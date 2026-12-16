@@ -1,0 +1,32 @@
+{
+  "id": "/sweetest-lemon/",
+  "name": "Sweetest Lemon",
+  "short_name": "Sweetest Lemon",
+  "description": "Tap the sweetest lemon in each bunch. A 60-second game.",
+  "start_url": "/sweetest-lemon/",
+  "scope": "/sweetest-lemon/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4e7cb",
+  "theme_color": "#f4e7cb",
+  "icons": [
+    {
+      "src": "/sweetest-lemon/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sweetest-lemon/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sweetest-lemon/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
