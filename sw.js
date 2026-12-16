@@ -1,4 +1,4 @@
-const BASE = "/sweetest-lemon/";
+const BASE = "/Sweetest-lemon/";
 const CACHE = "sweetest-lemon-v2";
 const PRECACHE = [
   BASE,
